@@ -7,7 +7,7 @@ import { ArrowRight, Sparkles, ShieldCheck } from "lucide-react";
 
 export const Hero = () => {
   return (
-    <section className="relative min-h-[90vh] flex items-center justify-center pt-24 pb-12 px-6 overflow-hidden">
+    <section className="relative min-h-[90vh] flex items-center justify-center pt-32 pb-24 px-6 overflow-hidden">
       {/* Background Aura */}
       <div className="aura-soft translate-x-[-20%] translate-y-[-20%]" />
       <div className="aura-soft translate-x-[20%] translate-y-[20%] opacity-10" />
@@ -76,7 +76,15 @@ export const Hero = () => {
              className="absolute -bottom-8 -left-8 md:bottom-20 md:-left-12 bg-white p-6 rounded-3xl shadow-premium border border-slate-100 hidden sm:block"
            >
               <div className="flex items-center gap-4">
-                 <div className="w-12 h-12 rounded-2xl bg-brand-500 flex items-center justify-center text-white font-black text-xl">N</div>
+                 <div className="relative w-12 h-12">
+                    <Image 
+                       src="/nutribyte-logo-symbol.png" 
+                       alt="NutriByte" 
+                       fill 
+                       className="object-contain"
+                       priority
+                    />
+                 </div>
                  <div>
                     <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-1">Intelligence</p>
                     <p className="text-sm font-black text-slate-900">98.4% Confidence</p>

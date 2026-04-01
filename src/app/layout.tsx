@@ -6,6 +6,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("http://localhost:3000"),
   title: "NutriByte | Intelligent AI Nutrition Assistant",
   description: "Decode your food in seconds. AI-powered insights with local-first scanning, built for your health roadmap.",
   openGraph: {

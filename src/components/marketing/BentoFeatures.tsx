@@ -32,7 +32,7 @@ const features = [
 
 export const BentoFeatures = () => {
   return (
-    <section className="px-6 max-w-6xl mx-auto py-24">
+    <section className="px-6 max-w-6xl mx-auto pt-12 pb-32">
       <div className="text-center mb-20 space-y-4">
         <h2 className="text-4xl md:text-7xl font-black text-slate-950 tracking-tighter leading-none">
            Built for the <br /> 

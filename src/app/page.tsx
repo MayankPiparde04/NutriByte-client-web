@@ -14,7 +14,7 @@ export default function Home() {
       
       <Navbar />
 
-      <article className="relative z-10 pt-20">
+      <article className="relative z-10">
         {/* Hero Section */}
         <Hero />
 
